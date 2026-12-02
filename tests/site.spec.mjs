@@ -84,7 +84,7 @@ for (const { path, loc, d } of LOCALES) {
           await page.waitForTimeout(200);
           await noSideScroll(page);
 
-          await expect(page.locator('.work-tile')).toHaveCount(9);
+          await expect(page.locator('.work-tile')).toHaveCount(10);
           await expect(page.locator('#experience .job')).toHaveCount(16);
           await expect(page.locator('#resume h2')).toHaveText(d.resume.h2);
 
