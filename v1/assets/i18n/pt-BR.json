@@ -367,11 +367,11 @@
     "exp": {
       "goapice": {
         "role": "Arquiteto de Software Sênior",
-        "dates": "Fev 2026 – Presente",
-        "desc": "Responsável pelo backend, pelos contratos Protobuf e pelo app de campo Flutter offline-first de uma plataforma de trade marketing: 125 MRs integrados em cinco repositórios em dez semanas, testes do BFF de 84 para 725, testes do app de 145 para 736, 21 builds para testadores em 24 dias. Reduzi uma consulta paginada de 1,29 milhão de linhas de ~35 s para ~2 s levando LIMIT/OFFSET até o Trino no motor de consultas em Python; redesenhei uma agregação de 46 milhões de linhas que estourava a memória para ~12 s por página. Comparei Trino e StarRocks com cargas reais de dashboards reproduzidas, conduzi uma auditoria de amplificação de computação em quatro serviços, construí um pipeline de FinOps na AWS que apontou economias de 30–60% do gasto mensal e publiquei 21 páginas de arquitetura por um publicador Wiki.js que escrevi. No início do ano: 165 commits endurecendo a modernização do Golyzer em React 18 / Vite / Module Federation, um editor de texto rico com TipTap e um motor de formatação condicional. Opero um fluxo de trabalho governado com Claude Code em múltiplas sessões (64 worktrees paralelos, hooks de proteção, skills de gates de qualidade) e escrevi o hook do time que impede agentes de aprovar ou integrar MRs.",
+        "dates": "Fev 2026 – Nov 2026",
+        "desc": "Responsável pelo backend, pelos contratos Protobuf e pelo app de campo Flutter offline-first de uma plataforma de trade marketing: 125 MRs integrados em cinco repositórios em dez semanas, testes do BFF de 84 para 725, testes do app de 145 para 736, 21 builds para testadores em 24 dias. Reduzi uma consulta paginada de 1,29 milhão de linhas de ~35 s para ~2 s levando LIMIT/OFFSET até o Trino no motor de consultas em Python; redesenhei uma agregação de 46 milhões de linhas que estourava a memória para ~12 s por página. Comparei Trino e StarRocks com cargas reais de dashboards reproduzidas, conduzi uma auditoria de amplificação de computação em quatro serviços, construí um pipeline de FinOps na AWS que apontou economias de 30–60% do gasto mensal e publiquei 21 páginas de arquitetura por um publicador Wiki.js que escrevi. No início do ano: 165 commits endurecendo a modernização do Golyzer em React 18 / Vite / Module Federation, um editor de texto rico com TipTap e um motor de formatação condicional. Operei um fluxo de trabalho governado com Claude Code em múltiplas sessões (64 worktrees paralelos, hooks de proteção, skills de gates de qualidade) e escrevi o hook do time que impede agentes de aprovar ou integrar MRs.",
         "arch": {
           "title": "Arquiteto de Software Sênior",
-          "dates": "Ago 2026 – Presente"
+          "dates": "Ago 2026 – Nov 2026"
         },
         "fs": {
           "title": "Engenheiro Full-Stack Sênior",

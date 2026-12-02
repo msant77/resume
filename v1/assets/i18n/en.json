@@ -367,11 +367,11 @@
     "exp": {
       "goapice": {
         "role": "Senior Software Architect",
-        "dates": "Feb 2026 – Present",
-        "desc": "Own the backend, Protobuf contracts and offline-first Flutter field app of a trade-marketing platform: 125 merged MRs across five repositories in ten weeks, BFF tests 84 → 725, app tests 145 → 736, 21 tester builds in 24 days. Cut a 1.29M-row paged query from ~35 s to ~2 s by pushing LIMIT/OFFSET down to Trino in the Python query engine; redesigned a 46M-row out-of-memory aggregation to ~12 s per page. Benchmarked Trino against StarRocks on replayed production dashboard loads, led a compute-amplification audit across four services, built an AWS FinOps pipeline that surfaced savings worth 30–60% of monthly spend, and published 21 architecture pages through a Wiki.js publisher I wrote. Earlier in the year: 165 commits hardening the Golyzer React 18 / Vite / Module Federation modernization, a TipTap rich-text editor and a conditional-formatting engine. Run a governed multi-session Claude Code workflow (64 parallel worktrees, guard hooks, quality-gate skills) and wrote the team hook that keeps agents from approving or merging MRs.",
+        "dates": "Feb 2026 – Nov 2026",
+        "desc": "Owned the backend, Protobuf contracts and offline-first Flutter field app of a trade-marketing platform: 125 merged MRs across five repositories in ten weeks, BFF tests 84 → 725, app tests 145 → 736, 21 tester builds in 24 days. Cut a 1.29M-row paged query from ~35 s to ~2 s by pushing LIMIT/OFFSET down to Trino in the Python query engine; redesigned a 46M-row out-of-memory aggregation to ~12 s per page. Benchmarked Trino against StarRocks on replayed production dashboard loads, led a compute-amplification audit across four services, built an AWS FinOps pipeline that surfaced savings worth 30–60% of monthly spend, and published 21 architecture pages through a Wiki.js publisher I wrote. Earlier in the year: 165 commits hardening the Golyzer React 18 / Vite / Module Federation modernization, a TipTap rich-text editor and a conditional-formatting engine. Ran a governed multi-session Claude Code workflow (64 parallel worktrees, guard hooks, quality-gate skills) and wrote the team hook that keeps agents from approving or merging MRs.",
         "arch": {
           "title": "Senior Software Architect",
-          "dates": "Aug 2026 – Present"
+          "dates": "Aug 2026 – Nov 2026"
         },
         "fs": {
           "title": "Senior Full-Stack Engineer",
